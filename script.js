@@ -41,11 +41,8 @@ button.addEventListener('click', () => {
         case 3:
             element.setAttribute('href', 'https://unpkg.com/98.css');
             break;
-		case 4:
-			clickCount = 1;
-			break;
         default:
-            clickCount = 0;
+            clickCount = 3;
             break;
     }
 });
