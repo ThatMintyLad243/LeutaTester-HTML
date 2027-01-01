@@ -17,32 +17,3 @@ document.getElementById('clearButton').addEventListener('click', function() {
     document.getElementById('codeArea').value = '';
 	document.getElementById('output').innerHTML = '';
 });
-
-function repFunction() {
-	location.replace('https://github.com/ThatMintyLad243/LeutaTester-HTML')
-	alert("It's under-construction");
-}
-
-// If you don't like the look
-
-let clickCount = 0;
-const button = document.getElementById('uiChange');
-const element = document.getElementById('uiStyle');
-
-button.addEventListener('click', () => {
-    clickCount++;
-    switch (clickCount) {
-        case 1:
-            element.setAttribute('href', 'https://unpkg.com/xp.css');
-            break;
-        case 2:
-            element.setAttribute('href', 'https://unpkg.com/7.css');
-            break;
-        case 3:
-            element.setAttribute('href', 'https://unpkg.com/98.css');
-            break;
-        default:
-            clickCount = 3;
-            break;
-    }
-});
